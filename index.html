@@ -2,48 +2,21 @@
 <html>
 <head>
     <title>Online User Registration</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            background: #f2f2f2;
-            display: flex;
-            justify-content: center;
-            padding-top: 40px;
-        }
-
-        .container {
-            background: white;
-            padding: 25px;
-            width: 320px;
-            border-radius: 10px;
-        }
-
-        input, button {
-            width: 100%;
-            padding: 10px;
-            margin: 8px 0;
-            box-sizing: border-box;
-        }
-
-        button {
-            background: #2563eb;
-            color: white;
-            border: none;
-            cursor: pointer;
-        }
-    </style>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <div class="container">
         <h2>User Registration Form</h2>
 
-        <form>
-            <input type="text" placeholder="Full Name" required>
-            <input type="email" placeholder="Email Address" required>
-            <input type="password" placeholder="Password" required>
-            <input type="tel" placeholder="Phone Number" required>
+        <form onsubmit="registerUser(event)">
+            <input type="text" id="name" placeholder="Full Name" required>
+            <input type="email" id="email" placeholder="Email Address" required>
+            <input type="password" id="password" placeholder="Password" required>
+            <input type="tel" id="phone" placeholder="Phone Number" required>
             <button type="submit">Register</button>
         </form>
     </div>
+
+    <script src="script.js"></script>
 </body>
 </html>
